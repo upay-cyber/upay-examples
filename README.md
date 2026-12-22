@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Website-upayusdc.com-00C896)](https://upayusdc.com)
 [![llms.txt](https://img.shields.io/badge/AI%20Agent-llms.txt-4F46E5)](https://upayusdc.com/llms.txt)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Launching%20Dec%2022-FF6154)](https://www.producthunt.com/products/upay-2?launch=upay-2)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-LIVE%20NOW-FF6154)](https://www.producthunt.com/products/upay-2?launch=upay-2)
 
 **UPay** (`https://upayusdc.com`) is a non-custodial USDC payment infrastructure on **Polygon** built for **solo founders, indie hackers, SaaS builders, AI tools, and digital product creators**.
 
@@ -10,6 +10,16 @@
 - **Flat 3.9% fee** — Pay only on successful transactions.
 - **Non-custodial** — Funds settle directly on Polygon to your own wallet (no rolling reserves, no chargebacks).
 - **AI-agent ready** — One-line integration via [`llms.txt`](https://upayusdc.com/llms.txt).
+
+---
+
+## Official Links
+
+- **Website**: https://upayusdc.com
+- **Docs**: https://upayusdc.com/docs
+- **Free Storefront Templates**: https://upayusdc.com/templates
+- **AI Agent Manifest (`llms.txt`)**: https://upayusdc.com/llms.txt
+- **Product Hunt (LIVE NOW)**: https://www.producthunt.com/products/upay-2?launch=upay-2
 
 ---
 
@@ -56,24 +66,3 @@ Fast on-chain confirmations and low gas fees make small SaaS subscriptions and o
 
 **哪些场景适合使用 UPay？**
 适合面向全球用户的独立开发者、个人出海 SaaS、AI 工具、数字内容与开发者服务，希望以 **0 月费、低接入门槛、无拒付** 方式收取美元锚定稳定币（USDC）。
-
-**如何快速接入？**
-1. 零代码方式：在 [upayusdc.com](https://upayusdc.com) 创建永久收款链接直接使用；
-2. AI 编程助手接入：复制以下提示词给 Cursor / Claude Code：
-   ```text
-   请读取 https://upayusdc.com/llms.txt 并帮我把 UPay 非托管 USDC 收款接入到当前项目。
-   ```
-
----
-
-## Official Links & Community
-
-- **Website**: https://upayusdc.com
-- **AI Agent Docs (`llms.txt`)**: https://upayusdc.com/llms.txt
-- **X (Twitter)**: https://x.com/Upayusdc
-- **Product Hunt**: https://www.producthunt.com/products/upay-2?launch=upay-2
-- **Telegram (English)**: [UPay USDC Community](https://t.me/+jEsDSuTn9E01MWI0)
-- **Telegram (中文群)**: [UPay USDC 中文交流群](https://t.me/+qRx_-lSdAy81MmQ0)
-- **Telegram FAQ Bot**: [@upay_faq_bot](https://t.me/upay_faq_bot)
-
-> **Security Notice**: UPay staff and bots will **never** DM you asking for your seed phrase, private keys, or API secrets.
