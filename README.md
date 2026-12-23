@@ -13,6 +13,18 @@
 
 ---
 
+## x402 v2 & MCP Server (AI Agent Discovery)
+
+**UPay USDC** is an independent service provider in the x402 v2 ecosystem (not affiliated with Coinbase).
+
+- **Public AI Service Marketplace**: https://upayusdc.com/agents (search 52,000+ public x402 v2 services)
+- **MCP Server (JSON-RPC 2.0)**: `https://api.upayusdc.com/api/v1/mcp`
+  - Tools: `discover_services`, `inspect_service`, `compare_services`, `call_service`, `prepare_payment`
+- **Discovery API**: `https://api.upayusdc.com/api/v1/discovery/services?q=<keyword>`
+- **x402 v2 Facilitator**: `GET /api/v1/x402/supported`, `POST /api/v1/x402/verify` (`settle` is disabled by default for safety)
+
+---
+
 ## Official Links
 
 - **Website**: https://upayusdc.com
@@ -50,19 +62,3 @@ No. UPay is non-custodial. Payments settle directly on Polygon to the merchant's
 
 **Why Polygon?**
 Fast on-chain confirmations and low gas fees make small SaaS subscriptions and one-off digital product payments practical.
-
----
-
-## 中文说明（独立开发者出海轻量收款示例）
-
-**UPay**（`https://upayusdc.com`）是面向**独立开发者、出海 SaaS、AI 工具与数字产品创作者**的 **Polygon 链上非托管 USDC 收款基础设施**。
-
-- **$0 / 月**：无月费、无最低交易量要求、无强制订阅。
-- **统一 3.9% 费率**：仅按成功交易收费。
-- **非托管直达钱包**：资金在 Polygon 链上直接结算至商户自有钱包，无拒付（No Chargebacks）。
-- **AI Agent 一句话接入**：直接让 Cursor / Claude Code 等编程助手读取 [`https://upayusdc.com/llms.txt`](https://upayusdc.com/llms.txt)。
-
-### 常见问题（中文）
-
-**哪些场景适合使用 UPay？**
-适合面向全球用户的独立开发者、个人出海 SaaS、AI 工具、数字内容与开发者服务，希望以 **0 月费、低接入门槛、无拒付** 方式收取美元锚定稳定币（USDC）。
