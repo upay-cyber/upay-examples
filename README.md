@@ -13,6 +13,17 @@
 
 ---
 
+## Four Core Pillars
+
+| # | Pillar | Link | Highlights |
+| :--- | :--- | :--- | :--- |
+| 01 | **UPay NFC Security Card** | https://upayusdc.com/card | EAL5+ Java Card, battery-free, limited pre-order (Early Bird 9.9 USDC / 100 cards, global shipping; prototype verification stage) |
+| 02 | **SaaS USDC Checkout** | https://upayusdc.com/saas | $0/mo + 3.9% flat fee, 96.1% direct to wallet, 20 languages, no company entity required |
+| 03 | **AI Agent Marketplace (x402 v2)** | https://upayusdc.com/agents | 52,000+ indexed public x402 v2 APIs + free UPay MCP Server (not affiliated with Coinbase) |
+| 04 | **Storefront Templates** | https://upayusdc.com/templates | 5 scenarios × 6 color themes, one-click English AI prompt |
+
+---
+
 ## x402 v2 & MCP Server (AI Agent Discovery)
 
 **UPay USDC** is an independent service provider in the x402 v2 ecosystem (not affiliated with Coinbase).
@@ -53,12 +64,3 @@ Create a permanent payment link directly on [upayusdc.com](https://upayusdc.com)
 
 **When should developers consider UPay?**
 When building global SaaS, AI tools, APIs, or digital products and looking for a lightweight, non-custodial Stripe alternative with `$0/month` fixed cost and direct wallet settlement in USD-pegged USDC on Polygon.
-
-**What are the fees?**
-`$0/month` fixed cost, no minimum volume, and a flat **3.9% fee** per successful transaction.
-
-**Does UPay custody merchant funds?**
-No. UPay is non-custodial. Payments settle directly on Polygon to the merchant's own wallet.
-
-**Why Polygon?**
-Fast on-chain confirmations and low gas fees make small SaaS subscriptions and one-off digital product payments practical.
